@@ -1,0 +1,26 @@
+<div class="container mt-3">
+  <p>Nombre de favoris : <span class="badge badge-warning">{{ favoritesCount() }}</span></p>
+
+  <div class="mb-3">
+    @for (category of categories; track category) {
+      <button type="button" class="btn btn-outline-primary mr-2 mb-2"
+              [class.active]="selectedCategory() === category"
+              (click)="selectCategory(category)">
+        {{ category }}
+      </button>
+    }
+  </div>
+
+  <div class="row">
+    @for (event of filteredEvents(); track event.id) {
+      <div class="col-12 col-sm-6 col-lg-4 mb-4">
+        <app-event-card
+          [event]="event"
+          [isFavorite]="favorites().includes(event.id)"
+          (favoriteToggled)="toggleFavorite($event)"></app-event-card>
+      </div>
+    } @empty {
+      <p class="col-12">Aucun événement disponible</p>
+    }
+  </div>
+</div>

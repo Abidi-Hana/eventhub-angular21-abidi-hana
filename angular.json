@@ -1,0 +1,15 @@
+{"version":1,"projects":{"eventhub":{"projectType":"application","root":"","sourceRoot":"src","prefix":"app","architect":{
+"build":{"builder":"@angular/build:application","options":{"browser":"src/main.ts","index":"src/index.html","tsConfig":"tsconfig.json","assets":[{"glob":"**/*","input":"public"}],"styles":["node_modules/bootstrap/dist/css/bootstrap.min.css","src/styles.css"]}},
+"serve": {
+  "builder": "@angular/build:dev-server",
+  "options": {
+    "buildTarget": "eventhub:build"
+  }
+}
+}
+}
+},
+"cli": {
+"analytics": "931c8034-6165-4449-8189-51ed79f688ad"
+}
+}
