@@ -3,8 +3,7 @@ Réalisé par Hana Abidi.
 Application Angular qui présente les événements d’une association étudiante. Données locales, sans API.
 
 ## Versions
-Angular 21, TypeScript 5.9, Node.js 22 (compléter avec le résultat de `ng version`).
-
+Angular 21.2.28, Angular CLI 21.2.34, TypeScript 5.9.3, Node.js 22.16.0, npm 11.4.1.
 ## Installation et lancement
     npm install
     npm start
